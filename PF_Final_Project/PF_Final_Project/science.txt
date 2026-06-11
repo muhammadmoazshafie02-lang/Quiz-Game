@@ -1,0 +1,420 @@
+What is the chemical symbol for water?
+H2O
+O2
+CO2
+NaCl
+1
+1
+What is the unit of electric current?
+Volt
+Ampere
+Watt
+Ohm
+2
+2
+Which planet is known as the Red Planet?
+Earth
+Mars
+Jupiter
+Venus
+2
+1
+What force keeps us on the ground?
+Magnetism
+Gravity
+Friction
+Electricity
+2
+1
+What gas do plants absorb for photosynthesis?
+Oxygen
+Carbon Dioxide
+Nitrogen
+Hydrogen
+2
+1
+Which organ pumps blood throughout the body?
+Lungs
+Liver
+Heart
+Kidney
+3
+1
+What is the chemical symbol for oxygen?
+O
+H
+C
+N
+1
+1
+What is the center of an atom called?
+Electron
+Proton
+Nucleus
+Neutron
+3
+1
+Which particle determines the atomic number of an element?
+Electron
+Proton
+Neutron
+Photon
+2
+3
+Which planet is closest to the Sun?
+Earth
+Mercury
+Mars
+Venus
+2
+1
+Which part of the plant makes food?
+Root
+Leaf
+Stem
+Flower
+2
+1
+Which of these is a mammal?
+Frog
+Whale
+Lizard
+Shark
+2
+1
+Which vitamin is produced when sunlight hits skin?
+Vitamin A
+Vitamin B
+Vitamin C
+Vitamin D
+4
+1
+What is the largest planet in the solar system?
+Earth
+Mars
+Jupiter
+Venus
+3
+1
+What is the speed of light in a vacuum?
+3 × 10^8 m/s
+3 × 10^6 m/s
+3 × 10^5 km/s
+3 × 10^7 m/s
+1
+2
+What type of RNA carries amino acids to ribosomes?
+mRNA
+tRNA
+rRNA
+snRNA
+2
+3
+Which gas do humans breathe in to survive?
+Oxygen
+Carbon Dioxide
+Nitrogen
+Hydrogen
+1
+1
+Which organ helps filter blood?
+Heart
+Liver
+Kidney
+Lungs
+3
+1
+What is the freezing point of water?
+0°C
+50°C
+100°C
+-10°C
+1
+1
+Which planet has rings around it?
+Earth
+Saturn
+Mars
+Mercury
+2
+1
+What type of energy comes from the Sun?
+Kinetic
+Solar
+Thermal
+Mechanical
+2
+1
+Which part of the human body controls thoughts?
+Heart
+Brain
+Lungs
+Stomach
+2
+1
+What is the chemical formula of table salt?
+NaCl
+KCl
+CaCl2
+H2O
+1
+2
+Which organ produces insulin?
+Liver
+Pancreas
+Kidney
+Spleen
+2
+2
+What is the main gas responsible for global warming?
+Oxygen
+Carbon Dioxide
+Nitrogen
+Helium
+2
+2
+Which type of blood cells fight infection?
+Red Blood Cells
+White Blood Cells
+Platelets
+Plasma
+2
+2
+Which gas is used in balloons to make them float?
+Oxygen
+Helium
+Carbon Dioxide
+Nitrogen
+2
+2
+What is the chemical formula of ammonia?
+NH3
+CH4
+H2O
+NO2
+1
+3
+What type of bond is formed by sharing electrons?
+Ionic
+Covalent
+Hydrogen
+Metallic
+2
+2
+What is the chemical symbol for gold?
+Ag
+Au
+Gd
+Ga
+2
+2
+Which planet is known for its extreme winds and storms?
+Earth
+Mars
+Neptune
+Venus
+3
+2
+Which of these is a non-renewable resource?
+Solar Energy
+Wind Energy
+Coal
+Hydro Energy
+3
+2
+Which part of the cell contains DNA?
+Cytoplasm
+Mitochondria
+Nucleus
+Ribosome
+3
+2
+Which vitamin is important for blood clotting?
+Vitamin A
+Vitamin K
+Vitamin C
+Vitamin D
+2
+2
+Which layer of the Earth is liquid?
+Crust
+Mantle
+Outer Core
+Inner Core
+3
+2
+What type of energy is stored in food?
+Kinetic
+Potential
+Chemical
+Thermal
+3
+2
+What is the main function of the xylem in plants?
+Transport food
+Transport water
+Transport oxygen
+Transport hormones
+2
+3
+What is the boiling point of water at sea level?
+50°C
+75°C
+100°C
+150°C
+3
+1
+What is the SI unit of force?
+Joule
+Newton
+Watt
+Pascal
+2
+2
+Which force acts between charged particles?
+Gravitational
+Magnetic
+Electrostatic
+Frictional
+3
+3
+Which element is most abundant in the Earth's crust?
+Oxygen
+Iron
+Aluminum
+Silicon
+1
+2
+What is the main function of red blood cells?
+Carry Oxygen
+Fight Infection
+Clot Blood
+Produce Hormones
+1
+2
+What is the chemical symbol for sodium?
+Na
+S
+K
+N
+1
+2
+What is the chemical formula for ozone?
+O2
+O3
+CO2
+H2O
+2
+3
+Which particle has a negative charge?
+Proton
+Electron
+Neutron
+Photon
+2
+3
+What is the main gas in natural gas?
+Methane
+Carbon Dioxide
+Hydrogen
+Oxygen
+1
+3
+Which vitamin is water-soluble?
+Vitamin A
+Vitamin D
+Vitamin C
+Vitamin K
+3
+3
+Which organelle is known as the powerhouse of the cell?
+Ribosome
+Nucleus
+Mitochondria
+Golgi Body
+3
+3
+Which element is a noble gas?
+Sodium
+Neon
+Chlorine
+Iron
+2
+3
+What is the SI unit of pressure?
+Pascal
+Newton
+Joule
+Ampere
+1
+3
+Which planet has the largest volcano in the solar system?
+Earth
+Mars
+Venus
+Jupiter
+2
+3
+What is the pH of pure water?
+7
+0
+14
+1
+1
+3
+What is the main gas in the Earth's atmosphere?
+Oxygen
+Nitrogen
+Carbon Dioxide
+Argon
+2
+3
+What is HCl commonly known as?
+Water
+Salt
+Hydrochloric Acid
+Baking Soda
+3
+1
+Which type of lens is used to correct nearsightedness?
+Convex
+Concave
+Plano
+Bifocal
+2
+3
+What is the chemical symbol for mercury?
+Mg
+Hg
+Mn
+Mc
+2
+3
+Which organ detoxifies harmful substances in the body?
+Lungs
+Liver
+Kidney
+Heart
+2
+2
+Which organ is responsible for producing bile?
+Kidney
+Liver
+Pancreas
+Gallbladder
+2
+3
+What type of reaction releases energy in the form of heat?
+Endothermic
+Exothermic
+Synthesis
+Decomposition
+2
+3
+Which part of the brain controls balance and coordination?
+Cerebrum
+Cerebellum
+Medulla
+Hypothalamus
+2
+3

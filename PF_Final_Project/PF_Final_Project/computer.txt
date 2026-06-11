@@ -1,0 +1,420 @@
+Which markup language is used to structure web content?
+CSS
+JavaScript
+HTML
+Python
+3
+1
+Which device displays the output of a computer?
+Mouse
+Monitor
+Keyboard
+UPS
+2
+1
+What does SQL stand for?
+Structured Query Language
+System Query Logic
+Simple Quick Language
+Standard Query Level
+1
+3
+What is the smallest unit of data in computing?
+Bit
+Byte
+Kilobyte
+Megabyte
+1
+1
+Which protocol assigns IP addresses automatically?
+DNS
+DHCP
+SMTP
+FTP
+2
+3
+Which device is used to input text?
+Monitor
+Keyboard
+Speaker
+Printer
+2
+1
+Which memory is the fastest?
+Cache
+RAM
+ROM
+Flash
+1
+3
+Which protocol is used to send emails?
+HTTP
+SMTP
+FTP
+SSH
+2
+2
+Which device allows pointing and clicking?
+Keyboard
+Mouse
+Scanner
+Plotter
+2
+1
+Which part of the CPU performs calculations?
+Control Unit
+ALU
+Register
+Cache
+2
+2
+Which topology uses a central hub?
+Bus
+Ring
+Star
+Mesh
+3
+3
+What does RAM stand for?
+Read Access Mode
+Rapid Action Memory
+Random Access Memory
+Run Access Memory
+3
+1
+Which language is used to create web pages?
+Python
+C++
+HTML
+Java
+3
+2
+Which algorithm finds the shortest path?
+DFS
+BFS
+Dijkstra
+Insertion Sort
+3
+3
+Which device stores data permanently?
+RAM
+Cache
+Hard Disk
+Register
+3
+1
+What is pipelining in CPU architecture?
+Storage technique
+Instruction execution overlap
+Cooling method
+Power saving mode
+2
+3
+Which protocol secures web communication?
+HTTP
+FTP
+HTTPS
+SSH
+3
+2
+Which is a temporary memory?
+ROM
+RAM
+Hard Disk
+SSD
+2
+1
+Which scheduling algorithm is preemptive?
+FCFS
+Round Robin
+SJF
+FIFO
+2
+3
+What does GUI stand for?
+Graphic User Interface
+Global Utility Input
+General User Input
+Graphic Utility Interface
+1
+2
+Which OS is open-source?
+Windows
+Linux
+macOS
+ChromeOS
+2
+2
+What is the time taken to access memory called?
+Bandwidth
+Latency
+Throughput
+Cycle
+2
+3
+Which unit measures CPU speed?
+Bytes
+GHz
+MB
+Volts
+2
+2
+Which device connects computers in a network?
+Scanner
+Switch
+Monitor
+Keyboard
+2
+2
+What is the base of binary number system?
+4
+8
+2
+16
+3
+2
+Which is a system software?
+MS Word
+Windows
+Photoshop
+Chrome
+2
+1
+Which gate outputs true only when both inputs are true?
+OR
+AND
+XOR
+NOT
+2
+3
+Which file extension is used for images?
+.mp3
+.jpg
+.exe
+.docx
+2
+1
+Which memory is non-volatile?
+RAM
+Cache
+ROM
+Register
+3
+2
+What is malware?
+Hardware
+Harmful software
+Programming Language
+Output Device
+2
+2
+Which protocol resolves domain names to IP addresses?
+SMTP
+DHCP
+DNS
+FTP
+3
+3
+What is the full form of CPU?
+Central Processing Unit
+Control Program Unit
+Central Power Unit
+Control Processing Utility
+1
+1
+Which software translates code line by line?
+Compiler
+Interpreter
+Assembler
+Debugger
+2
+2
+What type of memory uses disk to extend RAM?
+Cache
+Virtual Memory
+ROM
+Flash
+2
+3
+What is the purpose of RAID 1?
+Speed
+Mirroring
+Striping
+Parity
+2
+3
+Which part of the computer is called its brain?
+Mouse
+CPU
+Monitor
+Keyboard
+2
+1
+Which connector is used for internet cable?
+USB
+HDMI
+Ethernet
+VGA
+3
+2
+Which language is a programming language?
+English
+Python
+French
+Spanish
+2
+1
+Which command copies files in Windows?
+cp
+copy
+mv
+dir
+2
+2
+What is the full form of URL?
+Uniform Resource Locator
+Universal Routing Line
+Unified Reference Locator
+Universal Reverse Link
+1
+1
+Which unit stores instructions for CPU?
+ALU
+RAM
+ROM
+CU
+2
+2
+What is the binary search time complexity?
+O(n)
+O(log n)
+O(n²)
+O(1)
+2
+3
+Which part of the system manages processes?
+Compiler
+Scheduler
+Loader
+Driver
+2
+3
+What is a pixel?
+Printed Element
+Primary Element
+Picture Element
+Program Element
+3
+2
+Which protocol is used for secure HTTP communication?
+FTP
+HTTPS
+SSH
+SMTP
+2
+2
+Which device is an output device?
+Keyboard
+Mouse
+Monitor
+Scanner
+3
+1
+What is the purpose of the OS?
+Manages hardware resources
+Stores electricity
+Create hardware
+Increase speed
+1
+2
+Which device is used to create presentations?
+MS Excel
+MS PowerPoint
+MS Word
+Photoshop
+2
+1
+Which algorithm uses FIFO?
+Stack
+Queue
+Graph
+Tree
+2
+3
+Which component stores data permanently?
+RAM
+ROM
+Hard Disk
+Cache
+3
+1
+Which generation introduced microprocessors?
+1st
+2nd
+3rd
+4th
+4
+2
+What type of software is an antivirus?
+Utility
+Driver
+Firmware
+Compiler
+1
+2
+What is the default port of HTTPS?
+110
+21
+25
+443
+4
+3
+Which memory is temporary and volatile?
+ROM
+SSD
+RAM
+CD
+3
+1
+Which protocol is used for sending files?
+FTP
+SMTP
+DNS
+HTTP
+1
+2
+Which of the following is a web browser?
+Photoshop
+Chrome
+Notepad
+WordPad
+2
+1
+Which part of the CPU fetches and decodes instructions?
+Control Unit
+ALU
+Cache
+Register
+1
+3
+Which of the following is an example of cloud storage?
+Hard Disk
+SSD
+Google Drive
+USB Flash Drive
+3
+1
+Which device converts digital signals to analog for communication?
+Modem
+Router
+Switch
+Hub
+1
+2
+What is the main function of a compiler?
+Execute programs
+Translate source code to machine code
+Store program files
+Render graphics
+2
+2
